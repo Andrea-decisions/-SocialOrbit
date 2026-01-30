@@ -1,0 +1,16 @@
+{
+  "name": "social-orbit-viewer",
+  "version": "1.0.0",
+  "description": "Timeline visualization for community tracking",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "lucide-react": "^0.562.0",
+    "recharts": "^3.7.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
